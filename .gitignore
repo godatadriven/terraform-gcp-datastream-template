@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.terraformrc
+
+# Local development files
+.DS_Store
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
